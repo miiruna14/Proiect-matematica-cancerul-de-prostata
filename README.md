@@ -13,9 +13,13 @@ metode mai potrivite pentru leziuni mici și localizate: **RPCA** (rang redus + 
 > Rezultatele arată comportamentul matematic al metodelor și NU sunt un instrument
 > de diagnostic.
 
+Lucrarea (partea teoretică și rezultatele): [`docs/Proiect_Algebra.pdf`](docs/Proiect_Algebra.pdf).
+
 ## Structura
 
 ```
+docs/
+  Proiect_Algebra.pdf  lucrarea: teoria, metodologia și rezultatele
 src/
   phantom.py        generator de fantome RMN multiparametrice (T2, DWI, ADC, DCE + 10 canale)
   linalg_tools.py   SVD trunchiat, pseudoinversă, SVT, soft-threshold, RPCA (IALM), NMF, HOSVD
